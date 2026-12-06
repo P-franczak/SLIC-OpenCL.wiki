@@ -2,7 +2,8 @@
 
 Projekt dzieli obraz na **superpiksele**, czyli zwarte obszary pikseli o podobnym kolorze. Korzysta z algorytmu SLIC w dwóch wariantach (**SLIC original** i **gSLICr**), każdy w wersji na **CPU** i na **GPU (OpenCL 1.2)**. Aplikacja graficzna pozwala ustawić parametry, oglądać kolejne iteracje i porównać wyniki CPU z GPU.
 
-<!-- TODO: obraz wejściowy i wynik obok siebie (mała rozdzielczość). -->
+<img width="1447" height="963" alt="945712461_1781970109555438_5159320788225407647_n" src="https://github.com/user-attachments/assets/48245727-43ee-471c-9303-ee7fd923e7ab" />
+
 
 ## Od czego zacząć
 
