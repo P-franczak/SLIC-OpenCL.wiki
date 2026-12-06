@@ -11,7 +11,7 @@ Projekt dzieli obraz na **superpiksele**, czyli zwarte obszary pikseli o podobny
 | --- | --- |
 | zbudować projekt | [[Instalacja]] |
 | uruchomić aplikację i zrozumieć parametry | [[Aplikacja]] |
-| zrozumieć, jak działa SLIC i czym różnią się warianty | [[Algorytm SLIC|Algorytm-SLIC]] |
+| zrozumieć, jak działa SLIC i czym różnią się warianty | [[Algorytm SLIC|Algorytm SLIC]] |
 | poznać kernele i organizację pamięci na GPU | [[Implementacja GPU|Implementacja-GPU]] |
 | sprawdzić, czy CPU i GPU dają ten sam wynik | [[Weryfikacja]] |
 | zobaczyć czasy i sposób pomiaru | [[Wydajność]] |
